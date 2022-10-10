@@ -16,3 +16,6 @@ info_set_index=info.set_index('planned_compilation_time',drop=False)
 
 # 将某个列设置为时间序列
 info.index=pd.to_datetime(info.index)
+
+# 查看某一列是否有重复值
+info.version_no.duplicated().any()
